@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alarme</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="card">
+    <div class="clock" id="clock">00:00:00</div>
+
+    <div class="controls">
+      <label for="alarmTime">Horário do alarme</label>
+      <input type="time" id="alarmTime" />
+
+      <div class="buttons">
+        <button id="btnSet">Definir alarme</button>
+        <button id="btnStop" disabled>Parar alarme</button>
+      </div>
+      <p id="status">Nenhum alarme definido</p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
